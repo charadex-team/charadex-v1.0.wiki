@@ -40,13 +40,17 @@ This is just a run down of what you'll need to do to get everything ready to run
 
 These are the changes you _need_ to make before you host anywhere.
 
-### In every HTML outside of folders:
+&nbsp;
+
+### HTML Outside of Folders
 - Update `<title>Charadex</title>` with your website name.
 - Update `<meta property="url" content="https://www.charadex.com/" />` with your intended site URL.
 - Update `<meta name="description" content="A tool for organizing small ARPGs and species.">` with your site's description.
 - For all .html with the `yourOptions` section, update `sheetID: "1GwgfLizD3HQCieGia6di-TfU4E3EipT9Jb0BDZQwNak",` with your sheet's ID.
 
-### In the `includes` folder:
+&nbsp;
+
+### `Includes` folder
 > The following are optional changes to the header and footer. I'm pointing them out so you don't forget to change or remove some links!
 
 **header.html**
@@ -64,8 +68,7 @@ These are the changes you _need_ to make before you host anywhere.
 
 &nbsp;
 
-<div align="center">From here, you're ready to go. I suggest looking into where you want to <a href="https://github.com/cheeriko/charadex/wiki/Hosting">host</a>
-before setting up sheets or editing the website any further.</div>
+<div align="center">From here, you're ready to go. I suggest looking into where you want to <a href="https://github.com/cheeriko/charadex/wiki/Hosting">host</a><br>before setting up sheets or editing the website any further.</div>
 
 &nbsp;
 
