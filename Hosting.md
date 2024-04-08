@@ -44,13 +44,17 @@ First, you'll need a [Netlify account](https://app.netlify.com/). Skip the getti
 
 1. <details><summary>:framed_picture: Find the <b>Sites</b> page and select <b>Add New Site</b> then <b>Import Existing Project</b></summary><img src="https://github.com/charadex-team/charadex-v1.0/blob/6a0ca3f28c890cfbf5bee3d82b735e7592d08d12/wiki_assets/hosting/netlify_tut_01.png"></details>
 
-1. Select **Deploy with Github** and authorize Netlify
+1. <details><summary>:framed_picture: Select <b>Deploy with Github</b> and authorize Netlify</summary><img src="https://github.com/charadex-team/charadex-v1.0/blob/f1fc926720ede9fbba46ce00e6ac3706a2fdbbb9/wiki_assets/hosting/netlify_tut_02.png"></details>
+
 1. Select your account to install
 1. Select **Only Select Repositories** and choose your site
 1. Select that repository after the window closes out
-1. Fill out the configuration with your **Site Name** and make sure it deploys from the **Main** branch, click **Deploy**
+
+1. <details><summary>:framed_picture: Fill out the configuration with your <b>Site Name</b> and make sure it deploys from the <b>Main</b> branch, click <b>Deploy</b></summary><img src="https://github.com/charadex-team/charadex-v1.0/blob/f1fc926720ede9fbba46ce00e6ac3706a2fdbbb9/wiki_assets/hosting/netlify_tut_03.png"></details>
+
 1. From there it will take a moment to deploy
-1. Go to the **Deploys** menu to get the link to your site
+
+1. <details><summary>:framed_picture: Go to the <b>Deploys</b> menu to get the link to your site</summary><img src="https://github.com/charadex-team/charadex-v1.0/blob/f1fc926720ede9fbba46ce00e6ac3706a2fdbbb9/wiki_assets/hosting/netlify_tut_03.png"></details>
 
 &nbsp;
 
