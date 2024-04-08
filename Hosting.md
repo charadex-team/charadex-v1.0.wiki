@@ -42,7 +42,7 @@ This tutorial will be based off of [Avistella's forum post on Toyhou.se](https:/
 
 First, you'll need a [Netlify account](https://app.netlify.com/). Skip the getting to know you screen and deployment screen.
 
-1. <details><summary>Find the **Sites** page and select **Add New Site** then **Import Existing Project**</summary><img src="https://img-l.ink/img/1ZZlSlF1O-Tssq_481H_FBYM40YsW1PVr.png"></details>
+1. <details><summary>:framed_picture: Find the <b>Sites</b> page and select <b>Add New Site</b> then <b>Import Existing Project</b></summary><img src="https://imgur.com/oyDph0G"></details>
 
 1. Select **Deploy with Github** and authorize Netlify
 1. Select your account to install
