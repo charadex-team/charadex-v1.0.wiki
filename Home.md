@@ -70,6 +70,10 @@ However, if anyone wishes to create tutorials on how to use these tools in simpl
 **Neocities isn't working.**
 > Neocities has unfortunately changed it's cores policy for any new users - this means you can not import from google sheets through JS. I've done my best to add alternatice hosting sources.
 
+&nbsp;\
+**Can I use this for something unrelated to species?**
+> Yes yes yes!! Use this for whatever you want, you have the power now !!! \ o /
+
 &nbsp;
 
 # Credits
@@ -79,6 +83,7 @@ However, if anyone wishes to create tutorials on how to use these tools in simpl
 - [Font Awesome Icones](https://fontawesome.com/icons)
 - [List.js](https://listjs.com/)
 - [Google Fonts](https://fonts.google.com/)
+- [img-l.ink](https://img-l.ink/) by [Moif](https://toyhou.se/moif)
 
 &nbsp;
 

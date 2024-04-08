@@ -42,7 +42,7 @@ This tutorial will be based off of [Avistella's forum post on Toyhou.se](https:/
 
 First, you'll need a [Netlify account](https://app.netlify.com/). Skip the getting to know you screen and deployment screen.
 
-1. <details><summary>:framed_picture: Find the <b>Sites</b> page and select <b>Add New Site</b> then <b>Import Existing Project</b></summary><img src="https://imgur.com/oyDph0G"></details>
+1. <details><summary>:framed_picture: Find the <b>Sites</b> page and select <b>Add New Site</b> then <b>Import Existing Project</b></summary><img src="https://github.com/charadex-team/charadex-v1.0/blob/6a0ca3f28c890cfbf5bee3d82b735e7592d08d12/wiki_assets/hosting/netlify_tut_01.png"></details>
 
 1. Select **Deploy with Github** and authorize Netlify
 1. Select your account to install
@@ -66,3 +66,7 @@ First, you'll need a [Netlify account](https://app.netlify.com/). Skip the getti
 - [AWS](https://aws.amazon.com/) has a free tier but again, I'm not familiar at hosting on it.
 
 If you know of any other sites, particularly user friendly ones, please let me know in the [discord server](https://discord.gg/3ghSjBug6a)!
+
+&nbsp;
+
+---
