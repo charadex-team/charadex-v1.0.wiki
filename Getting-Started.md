@@ -4,8 +4,6 @@
 
 I'm not very good at explaining things, but hopefully this helps!
 
-&nbsp;
-
 - **Sheet/Google Sheet/Database** - The Google Sheet you're using for Charadex.
 - **Column** - The y axis in the Google Sheet - but I will also be referring to the header on the column. (i.e. the 'Design Type' column - the column with all the design types in it)
 - **Row/Entry** - The x axis in the Google Sheet. All the information in this corresponds to the ID number.
@@ -20,8 +18,6 @@ I'm not very good at explaining things, but hopefully this helps!
 
 # II. Initial Set-Up
 
-&nbsp;
-
 This is just a run down of what you'll need to do to get everything ready to run. I intended for this to be plug and play, but Neocities decided to scorn me specifically, _so_ we'll need to do some more work. 
 
 **No matter what, you will need a Github account!!** So I implore you to make one now.
@@ -34,13 +30,13 @@ This is just a run down of what you'll need to do to get everything ready to run
 - Select the **uploading an existing file** link.
 - Because Github is a weirdo, you will need to highlight all the files in then **unzipped charadex file** and then **drag and drop** them into the upload area. Otherwise, you'll have to import only the first .html files and then have to upload the folders later. After they're uploading, hit **commit changes**, your repo should be ready to go!
 
+&nbsp;
+
 ---
 
 &nbsp;
 
 # III. Getting Ready to Host
-
-&nbsp;
 
 These are the changes you _need_ to make before you host anywhere.
 
@@ -62,11 +58,14 @@ These are the changes you _need_ to make before you host anywhere.
 - Update all social media links
 - Add your credits for the species
 
+&nbsp;
+
 ---
 
 &nbsp;
 
-From here, you're ready to go. I suggest looking into where you want to [host](https://github.com/cheeriko/charadex/wiki/Hosting) before setting up sheets or editing the website any further. 
+<div align="center">From here, you're ready to go. I suggest looking into where you want to [host](https://github.com/cheeriko/charadex/wiki/Hosting)
+before setting up sheets or editing the website any further.</div>
 
 &nbsp;
 
