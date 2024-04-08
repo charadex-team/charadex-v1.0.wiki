@@ -64,7 +64,7 @@ These are the changes you _need_ to make before you host anywhere.
 
 &nbsp;
 
-<div align="center">From here, you're ready to go. I suggest looking into where you want to [host](https://github.com/cheeriko/charadex/wiki/Hosting)
+<div align="center">From here, you're ready to go. I suggest looking into where you want to <a href="https://github.com/cheeriko/charadex/wiki/Hosting">host</a>
 before setting up sheets or editing the website any further.</div>
 
 &nbsp;
