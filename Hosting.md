@@ -20,12 +20,16 @@ Also keep in mind that Github's changes to your site are not instaneous - it tak
 
 **To host:**
 1. Go to you repository's `Settings`.
-1. If you plan on hosting for free, scroll all the way down the page to `Danger Zone`.
-1. Select `Change Visibility` and `Change to Public` - follow the steps given.
-1. After that, in the right-hand sidebar, select `Pages`.
-1. In the options, select the `Main` and `/(root)` branch to deploy from.
+
+1. <details><summary>:framed_picture: If you plan on hosting for free, scroll all the way down the page to <b>Danger Zone</b></summary><img src="https://github.com/charadex-team/charadex-v1.0/blob/a5643195bb1a2a06291ccf9caba4eea2413dfea4/wiki_assets/hosting/githost_tut_01.png"></details>
+
+1. Select **Change Visibility** and **Change to Public** - follow the steps given.
+
+1. <details><summary>:framed_picture: After that, in the right-hand sidebar, select <b>Pages</b></summary><img src="https://github.com/charadex-team/charadex-v1.0/blob/a5643195bb1a2a06291ccf9caba4eea2413dfea4/wiki_assets/hosting/githost_tut_02.png"></details>
+
+1. In the options, select the **Main** and **/(root)** branch to deploy from.
 1. Hit save, your site will take a moment to deploy.
-1. In the `Code` menu, your repo's homepage, there will be a yellow dot loading under `Deployments` - once it turns green, your site will be up and ready.
+1. In the **Code** menu, your repo's homepage, there will be a yellow dot loading under **Deployments** - once it turns green, your site will be up and ready.
 1. Once it's ready, you can click the link to the deployment and find the link to your website under 'Latest Deployments'.
 
 You should be good to go from there!
