@@ -19,14 +19,14 @@ You can host on Github for free, but your repository **must be public**! If you'
 Also keep in mind that Github's changes to your site are not instaneous - it takes a bit for it update the site.
 
 **To host:**
-- Go to you repository's `Settings`.
-- If you plan on hosting for free, scroll all the way down the page to `Danger Zone`.
-- Select `Change Visibility` and `Change to Public` - follow the steps given.
-- After that, in the right-hand sidebar, select `Pages`.
-- In the options, select the `Main` and `/(root)` branch to deploy from.
-- Hit save, your site will take a moment to deploy.
-- In the `Code` menu, your repo's homepage, there will be a yellow dot loading under `Deployments` - once it turns green, your site will be up and ready.
-- Once it's ready, you can click the link to the deployment and find the link to your website under 'Latest Deployments'.
+1. Go to you repository's `Settings`.
+1. If you plan on hosting for free, scroll all the way down the page to `Danger Zone`.
+1. Select `Change Visibility` and `Change to Public` - follow the steps given.
+1. After that, in the right-hand sidebar, select `Pages`.
+1. In the options, select the `Main` and `/(root)` branch to deploy from.
+1. Hit save, your site will take a moment to deploy.
+1. In the `Code` menu, your repo's homepage, there will be a yellow dot loading under `Deployments` - once it turns green, your site will be up and ready.
+1. Once it's ready, you can click the link to the deployment and find the link to your website under 'Latest Deployments'.
 
 You should be good to go from there!
 
@@ -42,16 +42,15 @@ This tutorial will be based off of [Avistella's forum post on Toyhou.se](https:/
 
 First, you'll need a [Netlify account](https://app.netlify.com/). Skip the getting to know you screen and deployment screen.
 
-1. Find the **Sites** page and select **Add New Site** then **Import Existing Project**
-<details><summary>:framed_picture: Example Image</summary><img src="https://img-l.ink/img/1ZZlSlF1O-Tssq_481H_FBYM40YsW1PVr.png"></details>
+1. <details><summary>Find the **Sites** page and select **Add New Site** then **Import Existing Project**</summary><img src="https://img-l.ink/img/1ZZlSlF1O-Tssq_481H_FBYM40YsW1PVr.png"></details>
 
-- Select **Deploy with Github** and authorize Netlify
-- Select your account to install
-- Select **Only Select Repositories** and choose your site
-- Select that repository after the window closes out
-- Fill out the configuration with your **Site Name** and make sure it deploys from the **Main** branch, click **Deploy**
-- From there it will take a moment to deploy
-- Go to the **Deploys** menu to get the link to your site
+1. Select **Deploy with Github** and authorize Netlify
+1. Select your account to install
+1. Select **Only Select Repositories** and choose your site
+1. Select that repository after the window closes out
+1. Fill out the configuration with your **Site Name** and make sure it deploys from the **Main** branch, click **Deploy**
+1. From there it will take a moment to deploy
+1. Go to the **Deploys** menu to get the link to your site
 
 &nbsp;
 
