@@ -12,7 +12,7 @@ Please note I'm not an actual dev and have absolutely no formal training. I've j
 
 **Set Ups**
 
-- [Download](https://github.com/cheeriko/charadex/releases/latest)
+- [Download](https://github.com/charadex-team/charadex-v1.0/releases/latest)
 - [Getting Started](https://github.com/cheeriko/charadex/wiki/Getting-Started)
 - [Sheet Set-Up](https://github.com/cheeriko/charadex/wiki/Sheet-Set-Up)
 - [Site Set-Up](https://github.com/cheeriko/charadex/wiki/Site-Set-Up)
@@ -31,35 +31,44 @@ Please note I'm not an actual dev and have absolutely no formal training. I've j
 
 &nbsp;
 
+# Helping the Project
+
+If you'd like to help, please fork the project and work within that fork <3
+
+If you are interested in contributing to the wiki, please remember that it is designed for individuals who may not have advanced technical skills. The content has been written to be as user-friendly as possible, avoiding the use of complex tools such as GIT, Notepad++, VSC, or any other software that may require additional knowledge or steps.
+
+However, if anyone wishes to create tutorials on how to use these tools in simple terms, or has resources that they believe would be beneficial, I am open to incorporating them into the wiki.
+
+&nbsp;
+
 # FAQ
 
 **How many characters can this baby hold?**  
-> I've tested this with a sheet with about 5000+ entries and it still worked - although load times are slow especially if you're using large images.
-> If you _do_ have that many entries though, I would really recommend having an actual site and database.
+> Uncertain, probably a lot. Enough for a smaller species for sure!
 
 &nbsp;\
 **Will you set this up for me?**
-> Unfortunately I don't have the time to even take set-up commissions. If I ever do get the time, I'll announce it on my [main Toyhouse](https://toyhou.se/cheeriko)!
+> I will be setting up commissions for this on the [Charadex Ko-Fi](https://ko-fi.com/charadex).
 
 &nbsp;\
 **Where should I host images?**
-> You can host them on your site (but that will require you to give permission to mods to add images). You <i>can</i> also use imgur, discord, toyhou.se, etc, but they do have rules on this type of use and it's best to check their TOS.
+> I'm encouraging everyone to host on either Toyhou.se or Google Sheets. I've already set up the v1.5 sheet to properly host google images through [Moif's Image Link Website](https://img-l.ink/)! (I also encourage you to support them, because this has helped a ton!)
 
 &nbsp;\
 **Are unwatermarked images safe on here?**
-> No. I've disabled right clicking on images but there's a bunch of ways to get past this.
+> No. I've disabled right clicking on images but this is easily surpassed. If you want easy watermarked images, I suggest just using Toyhou.se's watermarker for this purpose.
 
 &nbsp;\
-**I broke something!**
-> I'm sorry I can't help a lot on stuff like this. The best I can offer is to just recopy everything.
+**Something isn't working!**
+> You can ask for help in the [discord server](https://discord.gg/3ghSjBug6a)!
 
 &nbsp;\
 **I've found a bug!**
-> **Please do NOT contact me on Toyhou.se.** Please file a bug report [here](https://github.com/cheeriko/charadex/issues) and I'll look into it.
+> **Please do NOT contact me on Toyhou.se.** Please file a bug report [here](https://github.com/cheeriko/charadex/issues) or on the [discord server](https://discord.gg/3ghSjBug6a) and I'll look into it.
 
 &nbsp;\
-**Neocities says I need a membership to upload a file!!! You lied!**
-> You're right. I lied. Take me to jail. Verbally abuse me in DMs. But don't remove file and see if the dex still works, that would be blasphemous.
+**Neocities isn't working.**
+> Neocities has unfortunately changed it's cores policy for any new users - this means you can not import from google sheets through JS. I've done my best to add alternatice hosting sources.
 
 &nbsp;
 
@@ -67,7 +76,7 @@ Please note I'm not an actual dev and have absolutely no formal training. I've j
 
 - [Google Sheets](https://docs.google.com/spreadsheets/u/0/)
 - [Bootstrap 4.5](https://getbootstrap.com/docs/4.5/getting-started/introduction/)
-- [Bootstrap Icons](https://icons.getbootstrap.com/)
+- [Font Awesome Icones](https://fontawesome.com/icons)
 - [List.js](https://listjs.com/)
 - [Google Fonts](https://fonts.google.com/)
 
@@ -77,7 +86,7 @@ Please note I'm not an actual dev and have absolutely no formal training. I've j
 
 MIT License
 
-Copyright (c) 2021 Chee
+Copyright (c) 2021 - 2024 Cheeriko
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
