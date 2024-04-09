@@ -4,7 +4,8 @@ I'll only be explaining how to host on [Github](https://github.com/) and [Netlif
 
 **Neocities is no longer a viable free option for anyone who made an account after mid-2023.** They've updated their CORS policy to block any 3rd party sites from being imported, so you can no longer import via google sheets.
 
-And remember, **you will need a Github repository**! If you haven't created one, please go back to the [Getting Started](https://github.com/cheeriko/charadex/wiki/Getting-Started) page and follow those steps.
+> [!IMPORTANT]
+> And remember, **you will need a Github repository**! If you haven't created one, please go back to the [Getting Started](https://github.com/cheeriko/charadex/wiki/Getting-Started) page and follow those steps.
 
 &nbsp;
 
