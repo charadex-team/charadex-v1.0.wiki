@@ -8,8 +8,6 @@ If you're interested in using this tool, please refer to the links provided belo
 
 &nbsp;
 
----
-
 &nbsp;
 
 # Navigation
@@ -34,8 +32,6 @@ If you're interested in using this tool, please refer to the links provided belo
 
 &nbsp;
 
----
-
 &nbsp;
 
 # Helping the Project
@@ -47,8 +43,6 @@ If you are interested in contributing to the wiki, please remember that it is de
 However, if anyone wishes to create tutorials on how to use these tools in simple terms, or has resources that they believe would be beneficial, I am open to incorporating them into the wiki.
 
 &nbsp;
-
----
 
 &nbsp;
 
@@ -87,8 +81,6 @@ However, if anyone wishes to create tutorials on how to use these tools in simpl
 
 &nbsp;
 
----
-
 &nbsp;
 
 # Credits
@@ -101,8 +93,6 @@ However, if anyone wishes to create tutorials on how to use these tools in simpl
 - [img-l.ink](https://img-l.ink/) by [Moif](https://toyhou.se/moif)
 
 &nbsp;
-
----
 
 &nbsp;
 
