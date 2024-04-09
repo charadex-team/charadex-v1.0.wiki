@@ -11,7 +11,7 @@
 **HTML/Site**
 - Added the following pages:
 
-⋅⋅⋅* **404** - custom 404 page, might only work on github pages
+⋅⋅⋅-**404** - custom 404 page, might only work on github pages
 
 ⋅⋅⋅* **Inventories** - for player inventories
 ⋅⋅⋅* **Items** - for item catalogue
