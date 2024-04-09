@@ -10,6 +10,7 @@
 
 **HTML/Site**
 - Added the following pages:
+
 ⋅⋅⋅* **404** - custom 404 page, might only work on github pages
 ⋅⋅⋅* **Inventories** - for player inventories
 ⋅⋅⋅* **Items** - for item catalogue
@@ -21,6 +22,7 @@
 ⋅⋅⋅* **Traits** - for trait catalogue
 ⋅⋅⋅* **World** - a blank page to explain your species' world
 ⋅⋅⋅* **index.html** - this is now a nice front page that autofills with some info from above, like prompts and designs!
+
 - I've gone ahead and added some fancy JS for the header and footer so you'll only have to edit them once and it'll change on all pages
 - Added more meta tags
 - Added meta image - it's the most popular size for meta images
