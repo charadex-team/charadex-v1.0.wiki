@@ -47,7 +47,6 @@
 ## v1.4.0
 
 <details><summary><a href=""><b>Sheet Set-Up</b></a></summary> 
-
 &nbsp;
 
    1. <a href="">TBA</a>
