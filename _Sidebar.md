@@ -17,7 +17,7 @@
 
 </details>
 
-<details><summary><a href="">Hosting</a></summary>
+<details><summary><b><a href="">Hosting</a></b></summary>
 
    1. <a href="">Choosing a Host</a>
    1. <a href="">Github</a>
@@ -30,13 +30,13 @@
 
 ## v1.5.0
 
-<details><summary><a href="">Sheet Set-Up</a></summary>
+<details><summary><a href=""><b>Sheet Set-Up</b></a></summary>
 
    1. <a href="">TBA</a>
 
 </details>
 
-<details><summary><a href="">Site Set-Up</a></summary>
+<details><summary><a href=""><b>Site Set-Up</b></a></summary>
 
    1. <a href="">TBA</a>
 
@@ -46,7 +46,7 @@
 
 ## v1.4.0
 
-<details><summary><a href="">Sheet Set-Up</a></summary>
+<details><summary><a href=""><b>Sheet Set-Up</b></a></summary>
 
    1. <a href="">TBA</a>
 
