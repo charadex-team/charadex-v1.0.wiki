@@ -27,7 +27,6 @@
    1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/Hosting#iv-other-viable-options">Other Options</a>
 
 </details>
-&nbsp;
 
 ## v1.5.0
 
@@ -44,7 +43,6 @@
    1. <a href="">TBA</a>
 
 </details>
-&nbsp;
 
 ## v1.4.0
 
