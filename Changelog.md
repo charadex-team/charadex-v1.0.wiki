@@ -4,8 +4,9 @@
 - I've simplified it down and am only using very few formulas to keep it from lagging at all.
 - It has multiple new sheets for the site, including Inventory, Items, Traits, Prompts, FAQ, and Mods.
 - Option for logging any updates to the masterlsit has been removed. I will add a separate sheet back in if it's a wanted feature - but so far I've seen the feature neglected and chose to remove it altogether.
-- Due to wanting to use Zapier to more easily fill out the sheet from Discord, I've opted for the sheet to be filled out bottom to top instead of vice versa.
+- Due to wanting to use Zapier to more easily fill out the sheet from Discord, I've opted for the sheet to be filled out top to bottom instead of vice versa.
 - Images for MYOs are no longer automatically added, they'll need to be manually added.
+- There's now an option to hide entries (on the site only).
 
 **HTML/Site**
 - Added the following pages:
