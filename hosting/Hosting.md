@@ -8,8 +8,6 @@ And remember, **you will need a Github repository**! If you haven't created one,
 
 &nbsp;
 
----
-
 &nbsp;
 
 # II. Github
@@ -36,8 +34,6 @@ You should be good to go from there!
 
 &nbsp;
 
----
-
 &nbsp;
 
 # III. Netlify
@@ -61,8 +57,6 @@ First, you'll need a [Netlify account](https://app.netlify.com/). Skip the getti
 1. <details><summary>:framed_picture: Go to the <b>Deploys</b> menu to get the link to your site</summary><img src="https://github.com/charadex-team/charadex-v1.0/blob/f1fc926720ede9fbba46ce00e6ac3706a2fdbbb9/wiki_assets/hosting/netlify_tut_04.png"></details>
 
 &nbsp;
-
----
 
 &nbsp;
 

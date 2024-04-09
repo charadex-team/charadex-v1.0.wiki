@@ -1,9 +1,5 @@
 # I. Definitions
 
-&nbsp;
-
-I'm not very good at explaining things, but hopefully this helps!
-
 1. **Sheet/Google Sheet/Database** 1. The Google Sheet you're using for Charadex.
 1. **Column** 1. The y axis in the Google Sheet 1. but I will also be referring to the header on the column. (i.e. the 'Design Type' column 1. the column with all the design types in it)
 1. **Row/Entry** 1. The x axis in the Google Sheet. All the information in this corresponds to the ID number.
@@ -11,8 +7,6 @@ I'm not very good at explaining things, but hopefully this helps!
 1. **Masterlist** 1. Dependent on context. If you're working on the sheet, it means the 'Masterlist' page. If you're working on the site, it means the page with multiple items on it 1. not just the singular card.
 
 &nbsp;
-
----
 
 &nbsp;
 
@@ -31,8 +25,6 @@ This is just a run down of what you'll need to do to get everything ready to run
 1. Because Github is a weirdo, you will need to **highlight all the files in the unzipped charadex file** and then **drag and drop** them into the upload area. Otherwise, you'll have to import only the first .html files and then have to upload the folders later. After they're uploading, hit **commit changes**, your repo should be ready to go!
 
 &nbsp;
-
----
 
 &nbsp;
 

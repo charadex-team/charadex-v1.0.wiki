@@ -46,17 +46,20 @@
 
 ## v1.4.0
 
-<details><summary><a href="https://github.com/charadex-team/charadex-v1.0/wiki/Sheet-Set-up"><b>Sheet Set-Up</b></a></summary> 
+<details><summary><a href="https://github.com/charadex-team/charadex-v1.0/wiki/Sheet-Set-up"><b>Sheet Set-Up</b></a></summary>
 &nbsp;
 
-   1. <a href="">TBA</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.4.0-Sheet-Set-up#i-sheet-pages">Sheet Pages</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.4.0-Sheet-Set-up#ii-manipulating-data">Manipulating Data</a>
 
 </details>
 
 <details><summary><a href="https://github.com/charadex-team/charadex-v1.0/wiki/Site-Set-Up"><b>Site Set-Up</b></a></summary>
 &nbsp;
 
-   1. <a href="">TBA</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.4.0-Site-Set-Up#i-masterlist-options">Masterlist Options</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.4.0-Site-Set-Up#ii-adding-new-information">Adding Info</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.4.0-Site-Set-Up#iii-other-notes">Other Notes</a>
 
 </details>
 &nbsp;

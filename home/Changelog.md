@@ -38,8 +38,6 @@ There's a lot more but I forgot to write notes as a I went, gomen T v T
 
 &nbsp;
 
----
-
 &nbsp;
 
 ### v1.4.0 || My Third Eye Opens Slightly
@@ -60,8 +58,6 @@ There's a lot more but I forgot to write notes as a I went, gomen T v T
 
 &nbsp;
 
----
-
 &nbsp;
 
 ### v1.3.1 || Hotfix
@@ -69,8 +65,6 @@ There's a lot more but I forgot to write notes as a I went, gomen T v T
 - Sylueon patched the Google Sheet parser to parse the v4 API.
 
 &nbsp;
-
----
 
 &nbsp;
 
@@ -86,8 +80,6 @@ There's a lot more but I forgot to write notes as a I went, gomen T v T
 
 &nbsp;
 
----
-
 &nbsp;
 
 ### v1.2.0 || General Updates and QOL Fixes
@@ -99,8 +91,6 @@ There's a lot more but I forgot to write notes as a I went, gomen T v T
 > All updates have been tested in major browsers, but I can't guarantee they'll work in lesser known browsers.
 
 &nbsp;
-
----
 
 &nbsp;
 
