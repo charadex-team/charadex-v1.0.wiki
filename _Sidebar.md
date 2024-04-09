@@ -1,31 +1,28 @@
 
 ## General
 
-1. <details>
-  <summary><a href="">Home</a></summary>
+<details><summary><b><a href="">Home</a></b></summary>
 
--  <kbd><a href="">About</a></kbd>
--  <kbd><a href="">FAQ</a></kbd>
--  <kbd><a href="">Changelog</a></kbd>
-
-</details>
-
-1. <details>
-  <summary><a href="">Getting Started</a></summary>
-
--  <kbd><a href="">Definitions</a></kbd>
--  <kbd><a href="">Initial Set-Up</a></kbd>
--  <kbd><a href="">Getting Ready to Host</a></kbd>
+   1. <a href="">About</a>
+   1. <a href="">FAQ</a>
+   1. <a href="">Changelog</a>
 
 </details>
 
-1. <details>
-  <summary><a href="">Hosting</a></summary>
+<details><summary><b><a href="">Getting Started</a></b></summary>
 
--  <kbd><a href="">Choosing a Host</a></kbd>
--  <kbd><a href="">Github</a></kbd>
--  <kbd><a href="">Netlify</a></kbd>
--  <kbd><a href="">Other Options</a></kbd>
+   1. <a href="">Definitions</a>
+   1. <a href="">Initial Set-Up</a>
+   1. <a href="">Getting Ready to Host</a>
+
+</details>
+
+<details><summary><a href="">Hosting</a></summary>
+
+   1. <a href="">Choosing a Host</a>
+   1. <a href="">Github</a>
+   1. <a href="">Netlify</a>
+   1. <a href="">Other Options</a>
 
 </details>
 
@@ -33,17 +30,15 @@
 
 ## v1.5.0
 
-1. <details>
-  <summary><a href="">Sheet Set-Up</a></summary>
+<details><summary><a href="">Sheet Set-Up</a></summary>
 
--  <kbd><a href="">TBA</a></kbd>
+   1. <a href="">TBA</a>
 
 </details>
 
-1. <details>
-  <summary><a href="">Site Set-Up</a></summary>
+<details><summary><a href="">Site Set-Up</a></summary>
 
--  <kbd><a href="">TBA</a></kbd>
+   1. <a href="">TBA</a>
 
 </details>
 
@@ -51,16 +46,14 @@
 
 ## v1.4.0
 
-1. <details>
-  <summary><a href="">Sheet Set-Up</a></summary>
+<details><summary><a href="">Sheet Set-Up</a></summary>
 
--  <kbd><a href="">TBA</a></kbd>
+   1. <a href="">TBA</a>
 
 </details>
 
-1. <details>
-  <summary><a href="">Site Set-Up</a></summary>
+<details><summary><a href="">Site Set-Up</a></summary>
 
--  <kbd><a href="">TBA</a></kbd>
+   1. <a href="">TBA</a>
 
 </details>
