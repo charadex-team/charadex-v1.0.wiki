@@ -33,7 +33,10 @@
 <details><summary><a href=""><b>Sheet Set-Up</b></a></summary>
 &nbsp;
 
-   1. <a href="">TBA</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#i-features">Introduction</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#ii-manipulating-data">Manipulating Data</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#iii-sheet-pages">Sheet Pages</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#iv-advanced-usages">Advanced Usages</a>
 
 </details>
 
