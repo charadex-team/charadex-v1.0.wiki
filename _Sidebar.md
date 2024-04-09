@@ -1,12 +1,11 @@
 
 ## General
 
-<details open><summary><h3><a href="https://github.com/charadex-team/charadex-v1.0/wiki">Home</a></h3></summary>
-&nbsp;
+<details><summary><a href="https://github.com/charadex-team/charadex-v1.0/wiki"><b>Home</b></a></summary>
 
-   1. #### <a href="https://github.com/charadex-team/charadex-v1.0/wiki#about">About</a>
-   1. #### <a href="https://github.com/charadex-team/charadex-v1.0/wiki#faq">FAQ</a>
-   1. #### <a href="https://github.com/charadex-team/charadex-v1.0/wiki/Changelog">Changelog</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki#about">About</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki#faq">FAQ</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/Changelog">Changelog</a>
 
 </details>
 
@@ -29,7 +28,7 @@
 
 </details>
 
----
+&nbsp;
 
 ## v1.5.0
 
@@ -47,7 +46,7 @@
 
 </details>
 
----
+&nbsp;
 
 ## v1.4.0
 
