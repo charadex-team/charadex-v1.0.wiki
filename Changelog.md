@@ -1,4 +1,43 @@
-### v.4.0 || My Third Eye Opens Slightly
+### v1.5.0 || Another Major Overhaul
+
+**Sheet**
+- I've simplified it down and am only using very few formulas to keep it from lagging at all.
+- It has multiple new sheets for the site, including Inventory, Items, Traits, Prompts, FAQ, and Mods.
+- Option for logging any updates to the masterlsit has been removed. I will add a separate sheet back in if it's a wanted feature - but so far I've seen the feature neglected and chose to remove it altogether.
+- Due to wanting to use Zapier to more easily fill out the sheet from Discord, I've opted for the sheet to be filled out bottom to top instead of vice versa.
+- Images for MYOs are no longer automatically added, they'll need to be manually added.
+
+**HTML/Site**
+- Added the following pages:
+ - **404** - custom 404 page, might only work on github pages
+ - **Inventories** - for player inventories
+ - **Items** - for item catalogue
+ - **Masterlist** - index.html is no longer the masterlist
+ - **Prompts** - for archiving prompts/events
+ - **Species** - a blank page to use to explain your species
+ - **Staff** - a page to list all your staff members
+ - **Terms** - your Terms of Service page, already filled out with a very general TOS
+ - **Traits** - for trait catalogue
+ - **World** - a blank page to explain your species' world
+ - **index.html** - this is now a nice front page that autofills with some info from above, like prompts and designs!
+- I've gone ahead and added some fancy JS for the header and footer so you'll only have to edit them once and it'll change on all pages
+- Added more meta tags
+- Added meta image - it's the most popular size for meta images
+- Added anti-ai scraping directives
+- Updated some of the CSS to make the place cleaner
+
+**Javascript**
+- Has been separated and cleaned up to make it easier to edit and use.
+- Reworded some areas for clarity - like param buttons are now faux folders
+- Sheet array keys should now make it easier for you to add your own images and links to the dex
+- There are now 2 different types of global Charadex functions - one for the gallery and cards and one just for the gallery
+- There's a custom function for inventories and the front page as well
+
+There's a lot more but I forgot to write notes as a I went, gomen T v T
+
+&nbsp;
+
+### v1.4.0 || My Third Eye Opens Slightly
 
 - Another semi-complete remake.
 - JS has been overhauled, and hopefully easier to read?
@@ -14,11 +53,15 @@
 - Reorganized the HTML a bit for better readability
 - Died (again)
 
-### v.3.6 || Hotfix
+&nbsp;
+
+### v1.3.1 || Hotfix
 
 - Sylueon patched the Google Sheet parser to parse the v4 API.
 
-### v.3.5 || Ultimate Edition
+&nbsp;
+
+### v1.3.0 || Ultimate Edition
 
 - Completely redid everything. Because I'm nuts.
 - Switched to list.js instead of pagination.js.
@@ -28,7 +71,9 @@
 - Added the ability to add more info!! Like traits and junk.
 - Died.
 
-### v.2.0 || General Updates and QOL Fixes
+&nbsp;
+
+### v1.2.0 || General Updates and QOL Fixes
 
 - Consolidated the JS for the pages.
 - Added single cards you can link to and get the info.
@@ -36,7 +81,9 @@
 - YOU DO NOT NEED TO UPDATE THE INDEX FILE! Just the JS and CSS.
 > All updates have been tested in major browsers, but I can't guarantee they'll work in lesser known browsers.
 
-### v.1.0 || Launch
+&nbsp;
+
+### v1.0.0 || Launch
 
 - I didn't keep a changlog up to this point so this is where we will Begin.
 - Added changelog

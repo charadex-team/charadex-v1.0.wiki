@@ -1,10 +1,14 @@
 # About
 
-After Eclipse took out DeviantArt, I made Charadex to help other species creators organize and keep easier track of their masterlist.
+Charadex v1.0 is a tool designed to simplify the creation and maintenance of species websites.
 
-**And it's not limited to species!** If you just sell adopts or what to make a little organizer for your characters - this might help. I use it to keep track of role play AU's and my own designs too!
+By utilizing Google Sheets, users can generate logs of designs, items, player inventories, and other data, which is then utilized to create a user-friendly website that external users can easily navigate. Additionally, it can be hosted for free and is relatively easy to maintain and customize.
 
-Please note I'm not an actual dev and have absolutely no formal training. I've just been learning JS here and there and I feel like even jank code is better than no code LOL
+If you're interested in using this tool, please refer to the links provided below. I've done my best to write up clear and concise documentation.
+
+&nbsp;
+
+---
 
 &nbsp;
 
@@ -13,21 +17,24 @@ Please note I'm not an actual dev and have absolutely no formal training. I've j
 **Set Ups**
 
 - [Download](https://github.com/charadex-team/charadex-v1.0/releases/latest)
-- [Getting Started](https://github.com/cheeriko/charadex/wiki/Getting-Started)
-- [Sheet Set-Up](https://github.com/cheeriko/charadex/wiki/Sheet-Set-Up)
-- [Site Set-Up](https://github.com/cheeriko/charadex/wiki/Site-Set-Up)
+- [Getting Started](https://github.com/charadex-team/charadex-v1.0/wiki/Getting-Started)
+- [Sheet Set-Up](https://github.com/charadex-team/charadex-v1.0/wiki/Sheet-Set-Up)
+- [Site Set-Up](https://github.com/charadex-team/charadex-v1.0/wiki/Site-Set-Up)
 
 **Other Information**
 
-- [FAQ](https://github.com/cheeriko/charadex/wiki#faq)
-- [Credits](https://github.com/cheeriko/charadex/wiki#credits-for-framework)
-- [License](https://github.com/cheeriko/charadex/wiki#license)
-- [Change Log](https://github.com/cheeriko/charadex/wiki/Change-Log)
+- [FAQ](https://github.com/charadex-team/charadex-v1.0/wiki#faq)
+- [Credits](https://github.com/charadex-team/charadex-v1.0/wiki#credits-for-framework)
+- [License](https://github.com/charadex-team/charadex-v1.0/wiki#license)
+- [Change Log](https://github.com/charadex-team/charadex-v1.0/wiki/Change-Log)
 
 **Resources**
 
-- [Live Example](https://cheeriko.github.io/charadex/)
-- [Quickdex](https://cheeriko.github.io/charadex/quickdex)
+- [Live Example](https://charadex-team.github.io/charadex-v1.0/)
+
+&nbsp;
+
+---
 
 &nbsp;
 
@@ -38,6 +45,10 @@ If you'd like to help, please fork the project and work within that fork <3
 If you are interested in contributing to the wiki, please remember that it is designed for individuals who may not have advanced technical skills. The content has been written to be as user-friendly as possible, avoiding the use of complex tools such as GIT, Notepad++, VSC, or any other software that may require additional knowledge or steps.
 
 However, if anyone wishes to create tutorials on how to use these tools in simple terms, or has resources that they believe would be beneficial, I am open to incorporating them into the wiki.
+
+&nbsp;
+
+---
 
 &nbsp;
 
@@ -64,7 +75,7 @@ However, if anyone wishes to create tutorials on how to use these tools in simpl
 
 &nbsp;\
 **I've found a bug!**
-> **Please do NOT contact me on Toyhou.se.** Please file a bug report [here](https://github.com/cheeriko/charadex/issues) or on the [discord server](https://discord.gg/3ghSjBug6a) and I'll look into it.
+> **Please do NOT contact me on Toyhou.se.** Please file a bug report [here](https://github.com/charadex-team/charadex-v1.0/issues) or on the [discord server](https://discord.gg/3ghSjBug6a) and I'll look into it.
 
 &nbsp;\
 **Neocities isn't working.**
@@ -76,6 +87,10 @@ However, if anyone wishes to create tutorials on how to use these tools in simpl
 
 &nbsp;
 
+---
+
+&nbsp;
+
 # Credits
 
 - [Google Sheets](https://docs.google.com/spreadsheets/u/0/)
@@ -84,6 +99,10 @@ However, if anyone wishes to create tutorials on how to use these tools in simpl
 - [List.js](https://listjs.com/)
 - [Google Fonts](https://fonts.google.com/)
 - [img-l.ink](https://img-l.ink/) by [Moif](https://toyhou.se/moif)
+
+&nbsp;
+
+---
 
 &nbsp;
 
