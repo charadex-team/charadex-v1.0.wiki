@@ -9,17 +9,17 @@
 
 **HTML/Site**
 - Added the following pages:
- > - **404** - custom 404 page, might only work on github pages
- > - **Inventories** - for player inventories
- > - **Items** - for item catalogue
- > - **Masterlist** - index.html is no longer the masterlist
- > - **Prompts** - for archiving prompts/events
- > - **Species** - a blank page to use to explain your species
- > - **Staff** - a page to list all your staff members
- > - **Terms** - your Terms of Service page, already filled out with a very general TOS
- > - **Traits** - for trait catalogue
- > - **World** - a blank page to explain your species' world
- > - **index.html** - this is now a nice front page that autofills with some info from above, like prompts and designs!
+ > **404** - custom 404 page, might only work on github pages
+ > **Inventories** - for player inventories
+ > **Items** - for item catalogue
+ > **Masterlist** - index.html is no longer the masterlist
+ > **Prompts** - for archiving prompts/events
+ > **Species** - a blank page to use to explain your species
+ > **Staff** - a page to list all your staff members
+ > **Terms** - your Terms of Service page, already filled out with a very general TOS
+ > **Traits** - for trait catalogue
+ > **World** - a blank page to explain your species' world
+ > **index.html** - this is now a nice front page that autofills with some info from above, like prompts and designs!
 - I've gone ahead and added some fancy JS for the header and footer so you'll only have to edit them once and it'll change on all pages
 - Added more meta tags
 - Added meta image - it's the most popular size for meta images
@@ -34,6 +34,10 @@
 - There's a custom function for inventories and the front page as well
 
 There's a lot more but I forgot to write notes as a I went, gomen T v T
+
+&nbsp;
+
+---
 
 &nbsp;
 
@@ -55,9 +59,17 @@ There's a lot more but I forgot to write notes as a I went, gomen T v T
 
 &nbsp;
 
+---
+
+&nbsp;
+
 ### v1.3.1 || Hotfix
 
 - Sylueon patched the Google Sheet parser to parse the v4 API.
+
+&nbsp;
+
+---
 
 &nbsp;
 
@@ -73,6 +85,10 @@ There's a lot more but I forgot to write notes as a I went, gomen T v T
 
 &nbsp;
 
+---
+
+&nbsp;
+
 ### v1.2.0 || General Updates and QOL Fixes
 
 - Consolidated the JS for the pages.
@@ -83,7 +99,15 @@ There's a lot more but I forgot to write notes as a I went, gomen T v T
 
 &nbsp;
 
+---
+
+&nbsp;
+
 ### v1.0.0 || Launch
 
 - I didn't keep a changlog up to this point so this is where we will Begin.
 - Added changelog
+
+&nbsp;
+
+---
