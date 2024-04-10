@@ -44,11 +44,14 @@
 <details><summary><a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Site-Set-Up"><b>Site Set-Up</b></a></summary>
 &nbsp;
 
-   1. <a href="">TBA</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Site-Set-Up#i-brief-explanation-of-html-css-and-js">About HTML, CSS, and JS</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Site-Set-Up#ii-header-and-footer">Header and Footer</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Site-Set-Up#iii-pages-and-options">Pages and Options</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Site-Set-Up#iv-adding-new-information">Adding New Information</a>
 
 </details>
 
-<details><summary><a href=""><b>Transfer from v1.4</b></a></summary>
+<details><summary><a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.4.0-Transfer"><b>Transfer from v1.4</b></a></summary>
 &nbsp;
 
    1. <a href="">TBA</a>
@@ -57,16 +60,15 @@
 
 ## v1.4.0
 
-<details><summary><b><a href="https://github.com/charadex-team/charadex-v1.0/wiki/">Getting Started</b></a></summary>
+<details><summary><b><a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.4.0-Getting-Started">Getting Started</b></a></summary>
 &nbsp;
 
-   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/#i-definitions">Definitions</a>
-   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/#ii-initial-set-up">Initial Set-Up</a>
-   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/#iii-getting-ready-to-host">Getting Ready to Host</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.4.0-Getting-Started#i-definitions">Definitions</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.4.0-Getting-Started#ii-initial-set-up">Initial Set-Up</a>
 
 </details>
 
-<details><summary><a href="https://github.com/charadex-team/charadex-v1.0/wiki/Sheet-Set-up"><b>Sheet Set-Up</b></a></summary>
+<details><summary><a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.4.0-Sheet-Set-up"><b>Sheet Set-Up</b></a></summary>
 &nbsp;
 
    1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.4.0-Sheet-Set-up#i-sheet-pages">Sheet Pages</a>
@@ -74,7 +76,7 @@
 
 </details>
 
-<details><summary><a href="https://github.com/charadex-team/charadex-v1.0/wiki/Site-Set-Up"><b>Site Set-Up</b></a></summary>
+<details><summary><a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.4.0-Site-Set-Up"><b>Site Set-Up</b></a></summary>
 &nbsp;
 
    1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.4.0-Site-Set-Up#i-masterlist-options">Masterlist Options</a>
