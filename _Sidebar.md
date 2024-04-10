@@ -30,7 +30,7 @@
 
 </details>
 
-<details><summary><a href=""><b>Sheet Set-Up</b></a></summary>
+<details><summary><a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up"><b>Sheet Set-Up</b></a></summary>
 &nbsp;
 
    1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#introduction">Introduction</a>
@@ -41,7 +41,7 @@
 
 </details>
 
-<details><summary><a href=""><b>Site Set-Up</b></a></summary>
+<details><summary><a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Site-Set-Up"><b>Site Set-Up</b></a></summary>
 &nbsp;
 
    1. <a href="">TBA</a>
@@ -56,6 +56,25 @@
 </details>
 
 ## v1.4.0
+
+<details><summary><b><a href="https://github.com/charadex-team/charadex-v1.0/wiki/">Getting Started</b></a></summary>
+&nbsp;
+
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/#i-definitions">Definitions</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/#ii-initial-set-up">Initial Set-Up</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/#iii-getting-ready-to-host">Getting Ready to Host</a>
+
+</details>
+
+<details><summary><a href="https://github.com/charadex-team/charadex-v1.0/wiki/Hosting"><b>Hosting</b></a></summary>
+&nbsp;
+
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/Hosting#i-choosing-a-host">Choosing a Host</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/Hosting#ii-github">Github</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/Hosting#iii-netlify">Netlify</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/Hosting#iv-other-viable-options">Other Options</a>
+
+</details>
 
 <details><summary><a href="https://github.com/charadex-team/charadex-v1.0/wiki/Sheet-Set-up"><b>Sheet Set-Up</b></a></summary>
 &nbsp;
