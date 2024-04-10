@@ -1,11 +1,11 @@
 
-## General
+# General
 
-<details><summary><a href="https://github.com/charadex-team/charadex-v1.0/wiki"><b>Home</b></a></summary>
+<details><summary><h2><a href="https://github.com/charadex-team/charadex-v1.0/wiki"><b>Home</b></a></h2></summary>
 
-   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki#about">About</a>
-   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki#faq">FAQ</a>
-   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/Changelog">Changelog</a>
+   1. <h3><a href="https://github.com/charadex-team/charadex-v1.0/wiki#about">About</a></h3>
+   1. <h3><a href="https://github.com/charadex-team/charadex-v1.0/wiki#faq">FAQ</a></h3>
+   1. <h3><a href="https://github.com/charadex-team/charadex-v1.0/wiki/Changelog">Changelog</a></h3>
 
 </details>
 
@@ -30,10 +30,18 @@
 
 ## v1.5.0
 
+<details><summary><a href=""><b>v1.4.0 => v1.5.0</b></a></summary>
+&nbsp;
+
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/">TBA</a>
+
+</details>
+
 <details><summary><a href=""><b>Sheet Set-Up</b></a></summary>
 &nbsp;
 
-   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#i-features">Introduction</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#introduction">Introduction</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#i-features">Features</a>
    1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#ii-manipulating-data">Manipulating Data</a>
    1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#iii-sheet-pages">Sheet Pages</a>
    1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#iv-advanced-usages">Advanced Usages</a>
