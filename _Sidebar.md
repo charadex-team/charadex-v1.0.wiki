@@ -9,6 +9,8 @@
 
 </details>
 
+## v1.5.0
+
 <details><summary><b><a href="https://github.com/charadex-team/charadex-v1.0/wiki/Getting-Started">Getting Started</b></a></summary>
 &nbsp;
 
@@ -28,15 +30,6 @@
 
 </details>
 
-## v1.5.0
-
-<details><summary><a href=""><b>1.4.0 => v1.5.0</b></a></summary>
-&nbsp;
-
-   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/">TBA</a>
-
-</details>
-
 <details><summary><a href=""><b>Sheet Set-Up</b></a></summary>
 &nbsp;
 
@@ -49,6 +42,13 @@
 </details>
 
 <details><summary><a href=""><b>Site Set-Up</b></a></summary>
+&nbsp;
+
+   1. <a href="">TBA</a>
+
+</details>
+
+<details><summary><a href=""><b>Transfer from v1.4</b></a></summary>
 &nbsp;
 
    1. <a href="">TBA</a>
