@@ -1,4 +1,52 @@
-# I. Choosing a Host
+# I. Local Hosting
+
+Since there is no way to easily edit and update your site anymore, it is best to do so locally (aka. making your computer into a server). This way, you can see your updates nearly instantaneously without having to repeatedly deploy your website. Unfortunately, **I can only provide instructions for Windows users**. If anyone would like to add information for Mac users or simply explain it better, I'm all for it.
+
+### Quick and Easy Method
+
+If you're using **Visual Studio Code**, you can skip the Windows Set-Up and try using one of these extensions: [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer), [Preview on Web Server](https://marketplace.visualstudio.com/items?itemName=yuichinukiyama.vscode-preview-server), or [Live Preview](https://marketplace.visualstudio.com/items?itemName=ms-vscode.live-server).
+
+1. Download and install [Visual Studio Code](https://code.visualstudio.com/)
+1. Open the **Extensions** tab on the left-hand side of the window (icon looks like stacked boxes)
+1. Search for one of the extensions mentioned above, install it
+1. In the top navigation bar, go to **File > Open Folder** and open the charadex folder.
+
+To open a file in the server, there might be an option in the bottom right or you may have to right-click a file and choose something like 'Open Preview'. Best to look at the extension's instructions first. 
+
+&nbsp;
+
+### Down and Dirty Method
+
+**Getting Windows Set-up**
+1. Search Windows for the **Control Panel**
+1. Select **Programs**
+1. Select **Turn Windows features on or off**
+1. Check the box next to **Internet Information Services** and save
+
+This will create a folder in your (C:) Drive named `inetpub`.
+
+**Starting Charadex Up**
+1. Rename the `charadex` folder to something simple - like your site name
+1. Find the `C:\inetpub` folder
+1. Move the `charadex` folder into the `wwwroot` folder
+1. Open your preferred browser and paste `http://localhost/charadex`
+
+Now your site should be up and ready to go. 
+
+**Editing Charadex**
+From here, you can edit the files in your preferred text editor, save them, and then reload their page to update how it looks in browser. I suggest using either [Notepad++](https://notepad-plus-plus.org/) or [Visual Studio Code](https://code.visualstudio.com/)
+
+&nbsp;
+
+### Updating on Github
+
+Go to your repository and select the `Add file` option and select `Upload Files`. Then drag and drop all the files in there and commit.
+
+&nbsp;
+
+&nbsp;
+
+# II. Choosing a Public Host
 
 I'll only be explaining how to host on [Github](https://github.com/) and [Netlify](https://www.netlify.com/) for now.
 
@@ -10,7 +58,7 @@ And remember, **you will need a Github repository**! If you haven't created one,
 
 &nbsp;
 
-# II. Github
+# III. Github
 
 You can host on Github for free, but your repository **must be public**! If you'd like it to be private, it'll be about $4 a month.
 
@@ -36,7 +84,7 @@ You should be good to go from there!
 
 &nbsp;
 
-# III. Netlify
+# IV. Netlify
 
 This tutorial will be based off of [Avistella's forum post on Toyhou.se](https://toyhou.se/~forums/14421.help-questions/483533.netlify-charadex-tutorial-solved?page=0#post-7480675). Huge thanks to them for helping others out with hosting while I was away <3 
 

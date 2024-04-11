@@ -38,6 +38,7 @@
    1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#ii-manipulating-data">Manipulating Data</a>
    1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#iii-sheet-pages">Sheet Pages</a>
    1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#iv-advanced-usages">Advanced Usages</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#v-transfering-from-v14-to-v15"><b>Transfer from v1.4</b></a>
 
 </details>
 
@@ -48,13 +49,6 @@
    1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Site-Set-Up#ii-header-and-footer">Header and Footer</a>
    1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Site-Set-Up#iii-pages-and-options">Pages and Options</a>
    1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Site-Set-Up#iv-adding-new-information">Adding New Information</a>
-
-</details>
-
-<details><summary><a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.4.0-Transfer"><b>Transfer from v1.4</b></a></summary>
-&nbsp;
-
-   1. <a href="">TBA</a>
 
 </details>
 
