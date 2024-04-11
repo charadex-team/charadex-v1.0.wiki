@@ -3,7 +3,6 @@
 **Sheet**
 - I've simplified it down and am only using very few formulas to keep it from lagging at all.
 - It has multiple new sheets for the site, including Inventory, Items, Traits, Prompts, FAQ, and Mods.
-- Option for logging any updates to the masterlsit has been removed. I will add a separate sheet back in if it's a wanted feature - but so far I've seen the feature neglected and chose to remove it altogether.
 - Due to wanting to use Zapier to more easily fill out the sheet from Discord, I've opted for the sheet to be filled out top to bottom instead of vice versa.
 - Images for MYOs are no longer automatically added, they'll need to be manually added.
 - There's now an option to hide entries (on the site only).
@@ -32,7 +31,7 @@
 - Reworded some areas for clarity - like param buttons are now faux folders
 - Sheet array keys should now make it easier for you to add your own images and links to the dex
 - There are now 2 different types of global Charadex functions - one for the gallery and cards and one just for the gallery
-- There's a custom function for inventories and the front page as well
+- Site configuration is located in a config.js file
 
 There's a lot more but I forgot to write notes as a I went, gomen T v T
 
