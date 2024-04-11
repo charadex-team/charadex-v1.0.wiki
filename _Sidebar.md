@@ -21,7 +21,7 @@
 
 ## v1.5.0
 
-<details><summary><b><a href="https://github.com/charadex-team/charadex-v1.0/wiki/Getting-Started">Getting Started</b></a></summary>
+<details><summary><b><a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Getting-Started">Getting Started</b></a></summary>
 &nbsp;
 
    1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/Getting-Started#i-definitions">Definitions</a>
