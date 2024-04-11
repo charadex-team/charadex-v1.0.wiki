@@ -26,9 +26,9 @@
 <details open><summary><b><a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Getting-Started">Getting Started</b></a></summary>
 &nbsp;
 
-   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/Getting-Started#i-definitions">Definitions</a>
-   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/Getting-Started#ii-initial-set-up">Initial Set-Up</a>
-   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/Getting-Started#iii-getting-ready-to-host">Getting Ready to Host</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Getting-Started#i-helpful-definitions">Definitions</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Getting-Started#ii-initial-set-up">Initial Set-Up</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Getting-Started#iii-getting-ready-to-host">Getting Ready to Host</a>
 
 </details>
 
