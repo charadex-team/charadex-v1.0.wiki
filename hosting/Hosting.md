@@ -2,6 +2,8 @@
 
 Since there is no way to easily edit and update your site anymore, it is best to do so locally (aka. making your computer into a server). This way, you can see your updates nearly instantaneously without having to repeatedly deploy your website. Unfortunately, **I can only provide instructions for Windows users**. If anyone would like to add information for Mac users or simply explain it better, I'm all for it.
 
+&nbsp;
+
 ### Quick and Easy Method
 
 If you're using **Visual Studio Code**, you can skip the Windows Set-Up and try using one of these extensions: [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer), [Preview on Web Server](https://marketplace.visualstudio.com/items?itemName=yuichinukiyama.vscode-preview-server), or [Live Preview](https://marketplace.visualstudio.com/items?itemName=ms-vscode.live-server).
@@ -108,7 +110,7 @@ First, you'll need a [Netlify account](https://app.netlify.com/). Skip the getti
 
 &nbsp;
 
-# IV. Other viable options
+# V. Other viable options
 
 - [Neocities](https://neocities.org/) is still viable if you pay for the pro version. It's much faster to update and edit from there as it's made to be user friendly.
 - [Nekoweb](https://nekoweb.org/) is similar to Neocities and promises a non-strict CORS Policy for free.

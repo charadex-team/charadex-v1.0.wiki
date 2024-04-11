@@ -2,6 +2,7 @@
 ## General
 
 <details><summary><a href="https://github.com/charadex-team/charadex-v1.0/wiki"><b>Home</b></a></summary>
+&nbsp;
 
    1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki#about">About</a>
    1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki#faq">FAQ</a>
@@ -12,10 +13,11 @@
 <details><summary><a href="https://github.com/charadex-team/charadex-v1.0/wiki/Hosting"><b>Hosting</b></a></summary>
 &nbsp;
 
-   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/Hosting#i-choosing-a-host">Choosing a Host</a>
-   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/Hosting#ii-github">Github</a>
-   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/Hosting#iii-netlify">Netlify</a>
-   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/Hosting#iv-other-viable-options">Other Options</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/Hosting#i-local-hosting">Local Hosting</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/Hosting#ii-choosing-a-host">Choosing a Host</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/Hosting#iii-github">Github</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/Hosting#iv-netlify">Netlify</a>
+   1. <a href="https://github.com/charadex-team/charadex-v1.0/wiki/Hosting#v-other-viable-options">Other Options</a>
 
 </details>
 
