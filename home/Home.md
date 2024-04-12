@@ -95,7 +95,7 @@ However, if anyone wishes to create tutorials on how to use these tools in simpl
 
 &nbsp;\
 **Neocities isn't working.**
-> Neocities has unfortunately changed it's cores policy for any new users - this means you can not import from google sheets through JS. I've done my best to add alternatice hosting sources.
+> Neocities has unfortunately changed it's CORS policy for any new users - this means you can not import from google sheets through JS. I've done my best to add alternative hosting sources.
 
 &nbsp;\
 **Can I use this for something unrelated to species?**
