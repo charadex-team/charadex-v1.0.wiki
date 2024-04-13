@@ -12,37 +12,45 @@ If you're interested in using this tool, please refer to the links provided belo
 
 # Navigation
 
-- [Wiki](https://github.com/charadex-team/charadex-v1.0/wiki)
-- [Hosting](https://github.com/charadex-team/charadex-v1.0/wiki/Hosting)
+> [Wiki](https://github.com/charadex-team/charadex-v1.0/wiki)<br /> 
+> [Hosting](https://github.com/charadex-team/charadex-v1.0/wiki/Hosting)
 
 ## v1.5.0
 
-- [Download Sheet](https://docs.google.com/spreadsheets/d/1ZtejMZmVxjQEpuSOcWcVbWbb8Lcj1zLRKJsjHL2G6JY/copy)
-- [Download Site](https://github.com/charadex-team/charadex-v1.0/releases/latest)
+**Downloads**
+> [Download Sheet](https://docs.google.com/spreadsheets/d/1ZtejMZmVxjQEpuSOcWcVbWbb8Lcj1zLRKJsjHL2G6JY/copy)<br /> 
+> [Download Site](https://github.com/charadex-team/charadex-v1.0/releases/latest)
 
-- [Sheet Example](https://docs.google.com/spreadsheets/d/1GwgfLizD3HQCieGia6di-TfU4E3EipT9Jb0BDZQwNak/edit?usp=sharing)
-- [Live Example](https://charadex-team.github.io/charadex-v1.0/)
+**Examples**
+> [Sheet Example](https://docs.google.com/spreadsheets/d/1GwgfLizD3HQCieGia6di-TfU4E3EipT9Jb0BDZQwNak/edit?usp=sharing)<br /> 
+> [Live Example](https://charadex-team.github.io/charadex-v1.0/)
 
-- [Getting Started](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Getting-Started)
-- [Sheet Set-Up](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up)
-- [Site Set-Up](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Site-Set-Up)
+**Guides**
+> [Getting Started](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Getting-Started)<br /> 
+> [Sheet Set-Up](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up)<br /> 
+> [Site Set-Up](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Site-Set-Up)
 
 ## v1.4.0
 
-- [Download Sheet](https://docs.google.com/spreadsheets/d/1l_F95Zhyj5OPQ0zs-54pqacO6bVDiH4rlh16VhPNFUc/copy)
-- [Download Site](https://github.com/charadex-team/charadex-v1.0/releases/tag/v1.4)
+**Downloads**
+> [Download Sheet](https://docs.google.com/spreadsheets/d/1l_F95Zhyj5OPQ0zs-54pqacO6bVDiH4rlh16VhPNFUc/copy)<br /> 
+> [Download Site](https://github.com/charadex-team/charadex-v1.0/releases/tag/v1.4)
 
-- [Getting Started](https://github.com/charadex-team/charadex-v1.0/wiki/v1.4.0-Getting-Started)
-- [Sheet Set-Up](https://github.com/charadex-team/charadex-v1.0/wiki/v1.4.0-Sheet-Set-up)
-- [Site Set-Up](https://github.com/charadex-team/charadex-v1.0/wiki/v1.4.0-Site-Set-Up)
+**Guides**
+> [Getting Started](https://github.com/charadex-team/charadex-v1.0/wiki/v1.4.0-Getting-Started)<br /> 
+> [Sheet Set-Up](https://github.com/charadex-team/charadex-v1.0/wiki/v1.4.0-Sheet-Set-up)<br /> 
+> [Site Set-Up](https://github.com/charadex-team/charadex-v1.0/wiki/v1.4.0-Site-Set-Up)
 
 ## Other
 
-- [FAQ](https://github.com/charadex-team/charadex-v1.0/wiki#faq)
-- [Credits](https://github.com/charadex-team/charadex-v1.0/wiki#credits)
-- [License](https://github.com/charadex-team/charadex-v1.0/wiki#license)
-- [Discord Server](https://discord.gg/3ghSjBug6a)
-- [Ko-Fi](https://ko-fi.com/charadex)
+**Information**
+> [FAQ](https://github.com/charadex-team/charadex-v1.0/wiki#faq)<br /> 
+> [Credits](https://github.com/charadex-team/charadex-v1.0/wiki#credits)<br /> 
+> [License](https://github.com/charadex-team/charadex-v1.0/wiki#license)
+
+**Support**
+> [Discord Server](https://discord.gg/3ghSjBug6a)<br /> 
+> [Ko-Fi](https://ko-fi.com/charadex)
 
 &nbsp;
 
@@ -87,7 +95,7 @@ However, if anyone wishes to create tutorials on how to use these tools in simpl
 
 &nbsp;\
 **Neocities isn't working.**
-> Neocities has unfortunately changed it's cores policy for any new users - this means you can not import from google sheets through JS. I've done my best to add alternatice hosting sources.
+> Neocities has unfortunately changed it's CORS policy for any new users - this means you can not import from google sheets through JS. I've done my best to add alternative hosting sources.
 
 &nbsp;\
 **Can I use this for something unrelated to species?**
