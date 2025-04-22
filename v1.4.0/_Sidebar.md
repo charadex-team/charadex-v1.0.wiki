@@ -1,4 +1,4 @@
-&nbsp;
+---
 
 ## 💾 Charadex 
 
@@ -29,4 +29,4 @@
   - 📋 [Sheet Set-Up](https://github.com/charadex-team/charadex-v1.0/wiki/v1.4.0-Sheet-Set-Up)
   - 💻 [Site Set-Up](https://github.com/charadex-team/charadex-v1.0/wiki/v1.4.0-Site-Set-Up)
 
-&nbsp;
+---
