@@ -26,4 +26,4 @@
 - 📂 **[v1.5.0](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Getting-Started)**
 - 📂 **[v1.4.0](https://github.com/charadex-team/charadex-v1.0/wiki/v1.4.0-Getting-Started)**
 
-&nbsp;
+---
