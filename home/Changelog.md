@@ -1,4 +1,4 @@
-### v1.5.0 || Another Major Overhaul
+# v1.5.0 || Another Major Overhaul
 
 **Sheet**
 - I've simplified it down and am only using very few formulas to keep it from lagging at all.
@@ -39,7 +39,7 @@ There's a lot more but I forgot to write notes as a I went, gomen T v T
 
 &nbsp;
 
-### v1.4.0 || My Third Eye Opens Slightly
+# v1.4.0 || My Third Eye Opens Slightly
 
 - Another semi-complete remake.
 - JS has been overhauled, and hopefully easier to read?
@@ -59,7 +59,7 @@ There's a lot more but I forgot to write notes as a I went, gomen T v T
 
 &nbsp;
 
-### v1.3.1 || Hotfix
+# v1.3.1 || Hotfix
 
 - Sylueon patched the Google Sheet parser to parse the v4 API.
 
@@ -67,7 +67,7 @@ There's a lot more but I forgot to write notes as a I went, gomen T v T
 
 &nbsp;
 
-### v1.3.0 || Ultimate Edition
+# v1.3.0 || Ultimate Edition
 
 - Completely redid everything. Because I'm nuts.
 - Switched to list.js instead of pagination.js.
@@ -81,7 +81,7 @@ There's a lot more but I forgot to write notes as a I went, gomen T v T
 
 &nbsp;
 
-### v1.2.0 || General Updates and QOL Fixes
+# v1.2.0 || General Updates and QOL Fixes
 
 - Consolidated the JS for the pages.
 - Added single cards you can link to and get the info.
@@ -93,11 +93,7 @@ There's a lot more but I forgot to write notes as a I went, gomen T v T
 
 &nbsp;
 
-### v1.0.0 || Launch
+# v1.0.0 || Launch
 
 - I didn't keep a changlog up to this point so this is where we will Begin.
 - Added changelog
-
-&nbsp;
-
----
