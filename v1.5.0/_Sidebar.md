@@ -5,7 +5,7 @@
 - 🏠 **[Home](https://github.com/charadex-team/charadex-v1.0/wiki/Home)**
 - 🗨️ **[FAQ](https://github.com/charadex-team/charadex-v1.0/wiki/FAQ)**
 - 🪵 **[Change Log](https://github.com/charadex-team/charadex-v1.0/wiki/Changelog)**
-- ✅ **[Official Site](https://charadex.com/)**
+- 🎯 **[Google Sheet Tips](https://github.com/charadex-team/charadex-v1.0/wiki/Google-Sheet-Tips)**
 
 
 ## 🔧 Setting Up
