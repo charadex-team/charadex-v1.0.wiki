@@ -1,5 +1,5 @@
 # I. Introduction
-This will be a cleaner version of the [v1.5.0 Documentation](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.5-Sheet-Set-Up). Nothing has changed about the sheet. If you were using v1.4.0 of the sheet and want to transfer over to v1.5.0, I suggest using the wiki linked, or wait for v1.5.6.
+This will be a cleaner version of the [v1.5.0 Documentation](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up). Nothing has changed about the sheet. If you were using v1.4.0 of the sheet and want to transfer over to v1.5.0, I suggest using the wiki linked, or wait for v1.5.6.
 
 &nbsp;
 
@@ -10,9 +10,9 @@ This will be a cleaner version of the [v1.5.0 Documentation](https://github.com/
 
 ## Navigation
 
-1. [Introduction](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.5-Sheet-Set-Up#i-introduction)
-1. [Manipulating Data](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.5-Sheet-Set-Up#ii-manipulating-data)
-1. [Sheet Pages](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.5-Sheet-Set-Up#iii-sheet-pages)
+1. [Introduction](https://github.com/charadex-team/charadex-v1.0/wiki/Sheet-Set-Up#i-introduction)
+1. [Manipulating Data](https://github.com/charadex-team/charadex-v1.0/wiki/Sheet-Set-Up#ii-manipulating-data)
+1. [Sheet Pages](https://github.com/charadex-team/charadex-v1.0/wiki/Sheet-Set-Up#iii-sheet-pages)
 
 &nbsp;
 
@@ -177,4 +177,4 @@ These are all the sheet pages and what they can do. You don't _have_ to keep the
 
 &nbsp;
 
-If you're all ready to go, it's time to set up your brand new site. Feel free to continue onto the [Site Set-Up](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.5-Site-Set-Up).
+If you're all ready to go, it's time to set up your brand new site. Feel free to continue onto the [Site Set-Up](https://github.com/charadex-team/charadex-v1.0/wiki/Site-Set-Up).

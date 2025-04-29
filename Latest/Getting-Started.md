@@ -69,4 +69,4 @@ Check these files and update any important links and information.
 
 From here, you're ready to go. I suggest looking into where you want to <a href="https://github.com/charadex-team/charadex-v1.0/wiki/Hosting">host</a> before setting up sheets or editing the website any further.
 
-If you have already found your host, continue to the [Sheet Set-Up Guide](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.5-Sheet-Set-Up).
+If you have already found your host, continue to the [Sheet Set-Up Guide](https://github.com/charadex-team/charadex-v1.0/wiki/Sheet-Set-Up).
