@@ -18,6 +18,7 @@
 
 ## 🪴 Beta Versions
 
+- 📂 **[v1.5.6](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.6-Home)**
 - 📂 **[v1.6.0](https://github.com/charadex-team/charadex-v1.0/wiki/v1.6.0-Home)**
 
 

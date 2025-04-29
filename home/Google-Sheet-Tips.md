@@ -1,4 +1,4 @@
-These are just a few thins that might make your life easier if you plan on actually editing Google Sheets directly.
+These are just a few things that might make your life easier if you plan on actually editing Google Sheets directly.
 
 ---
 
@@ -48,7 +48,22 @@ These are just a few thins that might make your life easier if you plan on actua
 
 &nbsp;
 
-## Duplicate Users (v1.6.0+)
+## Creating New Dropdowns
+
+1. Select the column letter you want to add the dropdown to.
+1. Deselect the first cell by pressing `CTRL` and clicking it.
+1. Right click the highlighted column portion and select `Dropdown`.
+1. Under **Critera** select `Dropdown (from a range)`.
+1. Click the grid icon in the box below.
+1. Select the `Options` sheet and click the first option of the section you'd like to add as a dropdown.
+1. `Shift` + click the last item of that section to highlight the entire thing.
+1. In the `Select a data range` menu, select `OK`.
+1. In the sheet you were editing, there should now be dropdowns that are automatically filled with your selected options.
+1. You can change how they look in the `Advanced Options` menu.
+
+&nbsp;
+
+## Duplicate Users (v1.5.6+)
 Since the data is so organic, you will run into creating duplicate entries in the User Masterlist. **They have to be dealt with manually, not through the forms.** 
 
 Personally, I get the IDs of the old entry and new entry, and filter out the inventory based on those IDs and add/merge items under the new ID. Delete the old entries and then delete the old entry from the User Masterlist.
