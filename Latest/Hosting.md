@@ -4,7 +4,7 @@ Despite this being made with absolute beginners in mind, it's best practice to s
 
 &nbsp;
 
-### Quick and Easy Method
+## Quick and Easy Method
 
 If you're using **Visual Studio Code**, you can skip the Windows Set-Up and try using one of these extensions: [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer), [Preview on Web Server](https://marketplace.visualstudio.com/items?itemName=yuichinukiyama.vscode-preview-server), or [Live Preview](https://marketplace.visualstudio.com/items?itemName=ms-vscode.live-server).
 
@@ -17,7 +17,7 @@ To open a file in the server, there might be an option in the bottom right or yo
 
 &nbsp;
 
-### Down and Dirty Method
+## Down and Dirty Method
 
 **Getting Windows Set-up**
 1. Search Windows for the **Control Panel**
@@ -40,7 +40,7 @@ From here, you can edit the files in your preferred text editor, save them, and 
 
 &nbsp;
 
-### Updating on Github
+## Updating on Github
 
 Go to your repository and select the `Add file` option and select `Upload Files`. Then drag and drop all the files in there and commit.
 
