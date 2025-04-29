@@ -35,7 +35,7 @@ This will create a folder in your (C:) Drive named `inetpub`.
 
 Now your site should be up and ready to go. 
 
-**Editing Charadex**
+## Editing Charadex
 From here, you can edit the files in your preferred text editor, save them, and then reload their page to update how it looks in browser. I suggest using either [Notepad++](https://notepad-plus-plus.org/) or [Visual Studio Code](https://code.visualstudio.com/).
 
 &nbsp;
