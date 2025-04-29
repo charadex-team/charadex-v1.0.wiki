@@ -1,115 +1,30 @@
-# Introduction
-The spreadsheet has undergone significant expansion with the introduction of version 1.5, resulting in increased complexity. While some features have been removed, many new ones have been added to enhance the logging process and improve overall efficiency and organization.
+# I. Introduction
+This will be a cleaner version of the [v1.5.0 Documentation](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.5-Sheet-Set-Up). Nothing has changed about the sheet. If you were using v1.4.0 of the sheet and want to transfer over to v1.5.0, I suggest using the wiki linked, or wait for v1.5.6.
 
 &nbsp;
 
-1. [Features](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#i-features)
-1. [Manipulating Data](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#ii-manipulating-data)
-   - [Important Shortcuts](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#important-shortcuts)
-   - [Changing Usernames](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#changing-usernames)
-   - [Adding New Rows](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#adding-new-rows)
-   - [Adding New Columns](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#adding-new-columns)
-1. [Sheet Pages](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#iii-sheet-pages)
-   - [Options](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#options)
-   - [Masterlist](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#masterlist)
-   - [Inventory](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#inventory)
-   - [Items](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#items)
-   - [Traits](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#traits)
-   - [Prompts](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#prompts)
-   - [FAQ](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#faq)
-   - [Mods](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#mods)
-1. [Advanced Usages](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#iv-advanced-usages)
-   - [Creating New Dropdowns](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#creating-new-dropdowns)
-1. [Transfering from v1.4 to v1.5](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Sheet-Set-Up#v-transfering-from-v14-to-v15)
+> [!CAUTION]  
+> **DO NOT SAVE ANY PERSONAL DATA SUCH AS EMAILS TO THIS SHEET!!!** This sheet is **PUBLIC**, even **HIDDEN ENTRIES** can be found. I can not stress how much you shouldn't save ANY PERSONAL DATA.
 
 &nbsp;
 
-# I. Features
+## Navigation
 
-These are features I've added in to make our lives easier.
-
-&nbsp;
-
-**Automatic IDs**
-   > The Masterlist, Inventory, Items, Traits, Prompts, and FAQ sheets are equipped with an automatic identification system that prevents the JavaScript from displaying duplicate entries. It is important not to alter these IDs.
-   > 
-   > The Masterlist has two different IDs - `ID` and `Sub ID`. The **Sub ID** is mainly for the visual purposes and the **ID** is a fallback in case the **Sub ID** is changed.
-   >
-   > The **Sub ID** will be assigned based on species prefixes, with each species being designated a unique number. So instead of `CAT0001, DOG0002, BUN0003, CAT0004, CAT0005, BUN0006` it will be `CAT0001, DOG0001, BUN0001, CAT0002, CAT0003, BUN0002`. (Hopefully this eliminates the need for multiple masterlists!)
-
-**Option to Hide Information**
-   > A new feature has been added to each sheet that allows users to hide items from view on the site. It is important to note that this action does not completely obscure the information from the public, as individuals with a link to the sheet can still access the information.
-
-**Autofill Dropdowns**
-   > There are now several dropdown menus available to assist in expediting the completion of information. All default dropdown options can be modified through the `Options` sheet.
-
-**Highlighting Duplicate Entries in Inventory**
-   > If you notice a name highlighted in red on the `Inventory` Sheet, it indicates a duplicate entry and that the user already possesses a bank account.
-
-&nbsp;
+1. [Introduction](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.5-Sheet-Set-Up#i-introduction)
+1. [Manipulating Data](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.5-Sheet-Set-Up#ii-manipulating-data)
+1. [Sheet Pages](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.5-Sheet-Set-Up#iii-sheet-pages)
 
 &nbsp;
 
 # II. Manipulating Data
 
-Some familiarity with Google Sheets is required for editing purposes. While the following list is not comprehensive, it covers the basic knowledge necessary to effectively utilize Charadex. I encourage you to search for any additional information or questions you may have regarding Google Sheets and its functionalities.
-
-&nbsp;
-
-## Important Shortcuts
-
-**Paste Plain Text**
-   > Use `CTRL` + `Shift` + `V` to post information in a cell with no formatting.
-
-**Create New Line**
-   > To insert a new line in a cell, type in the cell as usual and then use the keyboard shortcut `Alt` + `Enter`.
-
-**Current Date**
-   > To display the current date, simply click inside the cell and then press `Ctrl` + `:` on the keyboard.
-
-**Resize Row or Column**
-   > To adjust the row or column size, right-click on the row number or column letter and choose the option `Resize Row/Column`.
-
-**Find Info**
-   > To locate information in the sheet, please use the keyboard shortcut `Ctrl` + `F`.
-   >
-   > Selecting the **3 dots** button in the menu will enable you to access the _Find and Replace_ function to update information.
-
-**HTML**
-   > As a tip, you can utilize basic HTML in cells, which will display properly on the site.
-
-&nbsp;
-
-## Changing Usernames
-
-   1. In the sheet, press `CTRL` + `F` and select the button with **3 Dots** - a **Find and Replace** menu should pop up.
-   1. Fill in the first option with the old username and the second option with the new username.
-   1. Press `Replace All`.
-
-&nbsp;
-
-## Adding New Rows
-
-> To keep the cell's dropdowns, checkboxes, and other data validations, I implore you to use the followin method instead of select the 'Add [x] more rows...' button at the bottom of the page.
-
-   1. Click on the first row, then press the `Shift` key and click on the row before the last row.
-   1. Right click and select the `+ Insert [x] Rows Below` option.
-   1. You should have extra rows with the data validated cells intact.
-
-&nbsp;
-
-## Adding New Columns
-
-   1. Right click a column and select either `+ Insert 1 Column Left` or `+ Insert 1 Column Right`.
-   1. You have the option to utilize the same method as the rows mentioned previously.
-
-&nbsp;
+Some familiarity with Google Sheets is required for editing purposes. You can view all Google Sheet Tips & Tricks I have [here](https://github.com/charadex-team/charadex-v1.0/wiki/Google-Sheet-Tips). This list isn't exhaustive, there's a lot more you can do and if you would like me to add anything, let me know in the [discord](https://discord.gg/3ghSjBug6a).
 
 &nbsp;
 
 # III. Sheet Pages
 
-All the pages of the document along with their corresponding features are listed with detailed explanations. Please note that these options may be utilized in various ways beyond their intended purpose.
+These are all the sheet pages and what they can do. You don't _have_ to keep them the way they are, but if you change or add anything, you will need to update the site as well.
 
 &nbsp;
 
@@ -262,47 +177,4 @@ All the pages of the document along with their corresponding features are listed
 
 &nbsp;
 
-&nbsp;
-
-# IV. Advanced Usages
-
-I will add more information in the future.
-
-&nbsp;
-
-## Creating New Dropdowns
-
-   1. Select the column letter you want to add the dropdown to.
-   1. Deselect the first cell by pressing `CTRL` and clicking it.
-   1. Right click the highlighted column portion and select `Dropdown`.
-   1. Under **Critera** select `Dropdown (from a range)`.
-   1. Click the grid icon in the box below.
-   1. Select the `Options` sheet and click the first option of the section you'd like to add as a dropdown.
-   1. `Shift` + click the last item of that section to highlight the entire thing.
-   1. In the `Select a data range` menu, select `OK`.
-   1. In the sheet you were editing, there should now be dropdowns that are automatically filled with your selected options.
-   1. You can change how they look in the `Advanced Options` menu.
-
-&nbsp;
-
-&nbsp;
-
-# V. Transfering from v1.4 to v1.5
-
-This will be a really simple copy and paste from one sheet to another, literally nothing fancy. 
-
-Note that there will be changes to ID's and old links will most likely not work. If you'd like to use the old way of numbering, please copy paste the following into the **Design** header cell:
-
-```
-={"Design"; ARRAYFORMULA(IF(OFFSET(C1:C,1,0)="",,OFFSET(C1:C,1,0) & TEXT(OFFSET(A1:A,1,0),IF(ISBLANK(Options!F5),"0000",Options!F5))))}
-```
-
-For this process, we will reference the **Public Masterlist** instead of the log.
-
-1. Remove all prefixes from the `Options` sheet, we want just plain numbers
-1. Go to the `Public Masterlist` sheet and in the very first `ID` cell, replace it with this formula `={'Masterlist Log'!A1;SORT(FILTER(OFFSET('Masterlist Log'!A:A,1,0),OFFSET('Masterlist Log'!$A:$A,1,0) <> ""),1,true)}` - this should sort your Public Masterlist by descending order.
-1. Copy the relevant columns and paste them into the columns of Charadex v1.5. **Avoid copying and pasting IDs** as they will update automatically. 
-
-I recommend using `ctrl` + `shift` + `v` when pasting to ensure that the content is pasted as plain text and does not overwrite any dropdowns. I also suggest filling out any pertinent information on the log by hand.
-
-Once you're done, you can press `CTRL` + `Z` to undo any changes to your old sheet.
+If you're all ready to go, it's time to set up your brand new site. Feel free to continue onto the [Site Set-Up](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.5-Site-Set-Up).
