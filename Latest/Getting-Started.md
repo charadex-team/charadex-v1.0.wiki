@@ -1,7 +1,7 @@
 # I. Initial Set-Up
 
 1. If you haven't already, **create a GitHub account**. You'll need this to save and host your code.  
-1. Download or pull the [Charadex-v1.5.5-develop](https://github.com/charadex-team/charadex-v1.0/tree/v1.5.5-develop) branch. ([Direct download link.](https://github.com/charadex-team/charadex-v1.0/archive/refs/heads/v1.5.5-develop.zip))  
+1. Download or pull the [Charadex-v1.5.5-develop](https://github.com/charadex-team/charadex-v1.0/releases/tag/v1.5.5) release.  
 1. Copy the [v1.5.0 Google Sheet](https://docs.google.com/spreadsheets/d/1GwgfLizD3HQCieGia6di-TfU4E3EipT9Jb0BDZQwNak/). ([Direct download link.](https://docs.google.com/spreadsheets/d/1GwgfLizD3HQCieGia6di-TfU4E3EipT9Jb0BDZQwNak/copy))  
 1. **Share** the entire sheet via link. Make sure it is **View Only** — do not allow anyone to edit.  
 1. Sign in to GitHub and [create a new repository](https://github.com/new).  
