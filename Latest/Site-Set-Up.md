@@ -32,7 +32,7 @@ From here I'll be explaining what the basic page configuration options are and w
 
 ## Boilerplate
 
-``` JSON
+```
 
 charadex.page.[NAME OF PAGE] = {
 
